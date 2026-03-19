@@ -1,0 +1,213 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    text-align: center;
+    transition: 0.5s ease;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Title */
+.title {
+    font-size: 3em;
+    font-weight: 700;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+    color: white;
+    margin: 20px 0;
+    letter-spacing: 1px;
+}
+
+/* Card */
+.card {
+    background: rgba(255, 255, 255, 0.95);
+    width: 320px;
+    margin: 20px auto;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+}
+
+/* Card Hover Effect */
+.card:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.3);
+}
+
+/* Profile Image */
+img#profilePic {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #667eea;
+    margin-bottom: 20px;
+    box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+    transition: all 0.3s ease;
+}
+
+img#profilePic:hover {
+    transform: scale(1.1);
+    border-color: #764ba2;
+}
+
+/* Card Text Styling */
+.card h2 {
+    color: #333;
+    font-size: 1.8em;
+    margin: 15px 0;
+}
+
+.card p {
+    color: #666;
+    font-size: 1.1em;
+    margin: 10px 0;
+    line-height: 1.6;
+}
+
+.card h3 {
+    color: #667eea;
+    font-size: 1.3em;
+    margin-top: 20px;
+}
+
+/* Description */
+.description {
+    font-size: 1.2em;
+    text-align: center;
+    margin: 30px auto;
+    max-width: 800px;
+    line-height: 1.8;
+    color: white;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 25px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Animated Box */
+.animated-box {
+    width: 100px;
+    height: 100px;
+    margin: 30px auto;
+    border-radius: 15px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4), 0 5px 15px rgba(0, 0, 0, 0.3);
+    animation: colorChange 3s infinite;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.animated-box:hover {
+    transform: scale(1.1);
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.5);
+}
+
+/* Buttons */
+button {
+    padding: 12px 25px;
+    margin: 8px;
+    border-radius: 25px;
+    border: none;
+    cursor: pointer;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    font-size: 1em;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(102, 126, 234, 0.6);
+}
+
+button:active {
+    transform: translateY(-1px);
+}
+
+/* Inputs */
+input {
+    padding: 12px;
+    margin: 8px;
+    border-radius: 10px;
+    border: 2px solid #667eea;
+    font-size: 1em;
+    transition: all 0.3s ease;
+}
+
+input:focus {
+    outline: none;
+    border-color: #764ba2;
+    box-shadow: 0 0 10px rgba(102, 126, 234, 0.3);
+}
+
+/* Controls Section */
+.controls {
+    margin: 30px auto;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    max-width: 600px;
+}
+
+/* Lists */
+ul {
+    color: #333;
+    text-align: left;
+    display: inline-block;
+}
+
+li {
+    margin: 8px 0;
+    font-size: 1.1em;
+    transition: all 0.3s ease;
+}
+
+li:hover {
+    color: #667eea;
+    transform: translateX(5px);
+}
+
+/* Gray Theme */
+.gray-theme {
+    background: linear-gradient(135deg, #4a5568 0%, #2d3748 100%);
+    color: white;
+}
+
+.gray-theme .card {
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+}
+
+.gray-theme .card h2,
+.gray-theme .card h3,
+.gray-theme .card p {
+    color: white;
+}
+
+.gray-theme button {
+    background: linear-gradient(135deg, #a0aec0 0%, #718096 100%);
+    box-shadow: 0 4px 15px rgba(160, 174, 192, 0.4);
+}
+
+.gray-theme button:hover {
+    box-shadow: 0 8px 25px rgba(160, 174, 192, 0.6);
+}
+
+.gray-theme img#profilePic {
+    border-color: #a0aec0;
+    box-shadow: 0 5px 20px rgba(160, 174, 192, 0.4);
+}
+
+/* KEYFRAMES */
+@keyframes colorChange {
+    0%   { background: #ff6b6b; transform: rotate(0deg); }
+    25%  { background: #ffd93d; }
+    50%  { background: #6bcf7f; transform: rotate(180deg); }
+    75%  { background: #4d96ff; }
+    100% { background: #ff6b6b; transform: rotate(360deg); }
+}

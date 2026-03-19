@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Enhanced Student Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Animation Box -->
+    <div class="animated-box"></div>
+
+    <h1 class="title">🎓 Student Profile System</h1>
+
+    <!-- Profile Card -->
+    <div class="card">
+
+        <img id="profilePic" src="https://via.placeholder.com/120" alt="Profile">
+
+        <input type="file" id="uploadPic">
+
+        <h2 id="fullName"></h2>
+
+        <p>Age: <span id="age"></span></p>
+        <p>Course: <span id="course"></span></p>
+        <p>ID: <span id="studentID"></span></p>
+        <p>Year Level: <span id="yearLevel"></span></p>
+        <p>Status: <span id="status"></span></p>
+
+        <h3>Subjects (<span id="totalSubjects"></span>)</h3>
+        <ul id="subjectsList"></ul>
+
+    </div>
+
+    <!-- Description -->
+    <div class="description">
+        This enhanced system demonstrates advanced use of HTML, CSS, and JavaScript.
+        It includes animations, dynamic data updates, DOM manipulation, and user interaction.
+        Students can upload images, change themes, and interact with the system in real-time.
+    </div>
+
+    <!-- Controls -->
+    <div class="controls">
+        <input type="number" id="gradeInput" placeholder="Enter Grade">
+        <button onclick="checkGrade()">Check Grade</button>
+        <button onclick="showSummary()">Show Student Summary</button>
+        <button onclick="changeTheme()">Change Theme</button>
+    </div>
+
+    <!-- Date -->
+    <p id="dateTime"></p>
+
+    <!-- Math Section -->
+    <div class="math-section">
+        <h3>Math Calculations</h3>
+        <p id="round"></p>
+        <p id="sqrt"></p>
+        <p id="pow"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
